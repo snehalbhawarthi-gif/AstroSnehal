@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Astrologer Snehal | Vedic Astrology & Consultation</title>
+
+<meta name="description" content="Consult Astrologer Snehal for horoscope reading, marriage, career, finance guidance. Book online appointments easily.">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --bg: #f8f6f2;
+    --primary: #c9a96e;
+    --text: #2b2b2b;
+    --card: #ffffff;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    overflow-x: hidden;
+}
+
+/* 🌌 Zodiac symbols */
+.zodiac-bg span {
+    position: fixed;
+    font-size: 22px;
+    color: #c9a96e;
+    opacity: 0.12;
+    animation: floatZodiac linear infinite;
+}
+
+.zodiac-bg span:nth-child(1){left:10%; top:20%; animation-duration:20s;}
+.zodiac-bg span:nth-child(2){left:80%; top:30%; animation-duration:18s;}
+.zodiac-bg span:nth-child(3){left:50%; top:70%; animation-duration:22s;}
+.zodiac-bg span:nth-child(4){left:20%; top:80%; animation-duration:25s;}
+.zodiac-bg span:nth-child(5){left:70%; top:10%; animation-duration:19s;}
+.zodiac-bg span:nth-child(6){left:30%; top:40%; animation-duration:21s;}
+.zodiac-bg span:nth-child(7){left:60%; top:60%; animation-duration:23s;}
+.zodiac-bg span:nth-child(8){left:15%; top:55%; animation-duration:24s;}
+.zodiac-bg span:nth-child(9){left:85%; top:75%; animation-duration:20s;}
+.zodiac-bg span:nth-child(10){left:40%; top:15%; animation-duration:26s;}
+.zodiac-bg span:nth-child(11){left:75%; top:50%; animation-duration:22s;}
+.zodiac-bg span:nth-child(12){left:25%; top:65%; animation-duration:27s;}
+
+@keyframes floatZodiac {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-50px); }
+    100% { transform: translateY(0px); }
+}
+
+/* 🌀 Chakra animation */
+.chakra {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: 300px;
+    height: 300px;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(201,169,110,0.15) 0%, transparent 70%);
+    animation: rotateChakra 40s linear infinite;
+    pointer-events: none;
+}
+
+.chakra::before,
+.chakra::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(201,169,110,0.2);
+}
+
+.chakra::before {
+    width: 200px;
+    height: 200px;
+    top: 50px;
+    left: 50px;
+    animation: rotateChakra 25s linear infinite reverse;
+}
+
+.chakra::after {
+    width: 260px;
+    height: 260px;
+    top: 20px;
+    left: 20px;
+    animation: rotateChakra 60s linear infinite;
+}
+
+@keyframes rotateChakra {
+    from { transform: translate(-50%, -50%) rotate(0deg); }
+    to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+header {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+}
+
+.subtitle {
+    color: #777;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card {
+    background: var(--card);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 15px 0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* Services one column */
+.services-list {
+    text-align: left;
+    line-height: 2;
+}
+
+.services-list div {
+    border-bottom: 1px solid #eee;
+    padding: 8px 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 18px;
+    border-radius: 30px;
+    background: var(--primary);
+    color: white;
+    text-decoration: none;
+    margin-top: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.center {
+    text-align: center;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+}
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 20px;
+    text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🌌 Background Elements -->
+<div class="zodiac-bg">
+<span>♈</span><span>♉</span><span>♊</span><span>♋</span>
+<span>♌</span><span>♍</span><span>♎</span><span>♏</span>
+<span>♐</span><span>♑</span><span>♒</span><span>♓</span>
+</div>
+
+<div class="chakra"></div>
+
+<header>
+<h1>Astro Snehal</h1>
+<p class="subtitle">Guiding Your Destiny with Vedic Wisdom ✨</p>
+<a class="btn" href="#booking">Book Consultation</a>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>About</h2>
+<p>
+I am a Vedic astrologer with 3 years of formal training and practicing since 2020. Astrology is my family tradition and I represent the third generation.
+</p>
+</div>
+
+<div class="card">
+<h2>Services</h2>
+<div class="services-list">
+<div>🔮 Personal Horoscope Reading — ₹500</div>
+<div>💑 Marriage Compatibility — ₹750</div>
+<div>💼 Career Guidance — ₹500</div>
+<div>💰 Finance & Wealth — ₹500</div>
+<div>💎 Kundali Booklet — ₹500</div>
+<div>🔢 Kundali with Guidance — ₹750</div>
+</div>
+</div>
+
+<div class="card center" id="booking">
+<h2>Book Appointment</h2>
+<div class="calendly-inline-widget" data-url="https://calendly.com/snehalbhawarthi" style="height:600px;"></div>
+</div>
+
+<div class="card">
+<h2>Inquiry Form</h2>
+
+<form onsubmit="sendToWhatsApp(); return false;">
+<input type="text" id="name" placeholder="Full Name" required>
+<input type="email" id="email" placeholder="Email" required>
+<input type="tel" id="mobile" placeholder="Mobile Number" required>
+
+<label>Birth Date</label>
+<input type="date" id="birthdate" required>
+
+<label>Birth Time</label>
+<input type="time" id="birthtime" required>
+
+<input type="text" id="birthplace" placeholder="Birth Location" required>
+<input type="text" id="occupation" placeholder="Occupation">
+<textarea id="message" placeholder="Your Query"></textarea>
+
+<button class="btn">Send on WhatsApp</button>
+</form>
+
+</div>
+
+<div class="card center">
+<h2>Connect</h2>
+<p>📞 +91-9272110747</p>
+<p>📷 Instagram: @shubhambhavatu.astrology</p>
+
+<a class="btn" href="tel:+919272110747">Call Now</a>
+<a class="btn" href="https://wa.me/919272110747">WhatsApp Chat</a>
+</div>
+
+</div>
+
+<footer>© 2026 Astrologer Snehal</footer>
+
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+
+<script>
+function sendToWhatsApp(){
+let text = `New Inquiry:%0A
+Name: ${name.value}%0A
+Email: ${email.value}%0A
+Mobile: ${mobile.value}%0A
+Birth Date: ${birthdate.value}%0A
+Birth Time: ${birthtime.value}%0A
+Location: ${birthplace.value}%0A
+Occupation: ${occupation.value}%0A
+Query: ${message.value}`;
+
+window.open(`https://wa.me/919272110747?text=${text}`);
+}
+</script>
+
+<a class="whatsapp-float" href="https://wa.me/919272110747">💬</a>
+
+</body>
+</html>
